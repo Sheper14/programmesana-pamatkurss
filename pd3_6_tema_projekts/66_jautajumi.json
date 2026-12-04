@@ -1,0 +1,52 @@
+[
+    {
+        "teksts": "Kāda ir Latvijas galvaspilsēta?",
+        "varianti": ["Rīga", "Liepāja", "Daugavpils"],
+        "pareizais": 0
+    },
+    {
+        "teksts": "Kurā gadā tika proklamēta Latvijas Republika?",
+        "varianti": ["1940", "1918", "1991"],
+        "pareizais": 1
+    },
+    {
+        "teksts": "Kura upe plūst cauri Rīgai?",
+        "varianti": ["Gauja", "Venta", "Daugava"],
+        "pareizais": 2
+    },
+    {
+        "teksts": "Kā sauc Latvijas augstāko virsotni?",
+        "varianti": ["Gaiziņkalns", "Zilais kalns", "Sietiņiezis"],
+        "pareizais": 0
+    },
+    {
+        "teksts": "Kādas krāsas ir Latvijas karogā?",
+        "varianti": ["Zila un balta", "Zaļa un dzeltena", "Tumši sarkana un balta"],
+        "pareizais": 2
+    },
+    {
+        "teksts": "Kā sauc lielāko dziesmu un deju svētku norises vietu Rīgā?",
+        "varianti": ["Arēna Rīga", "Mežaparka Lielā estrāde", "Daugavas stadions"],
+        "pareizais": 1
+    },
+    {
+        "teksts": "Kurš arhitekts projektēja Rundāles pili?",
+        "varianti": ["Rastrelli", "Gaudí", "Eifelis"],
+        "pareizais": 0
+    },
+    {
+        "teksts": "Kurā jūrā atrodas Rīgas jūras līcis?",
+        "varianti": ["Melnajā jūrā", "Ziemeļjūrā", "Baltijas jūrā"],
+        "pareizais": 2
+    },
+    {
+        "teksts": "Kurā gadā Latvija iestājās Eiropas Savienībā?",
+        "varianti": ["2004", "1991", "2010"],
+        "pareizais": 0
+    },
+    {
+        "teksts": "Kurš putns ir Latvijas nacionālais putns?",
+        "varianti": ["Gulbis", "Baltā cielava", "Stārķis"],
+        "pareizais": 1
+    }
+]
