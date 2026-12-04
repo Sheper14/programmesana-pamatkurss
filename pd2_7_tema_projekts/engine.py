@@ -1,4 +1,4 @@
-"""Koda lauzēja dzinējs: binārās meklēšanas loģika."""
+"""Koda lauzēja dzinējs."""
 
 
 def aprekinat_minejumu(apaksa, augsa):
