@@ -8,8 +8,6 @@ Spēlētājs ievada vārdu, atbild uz 5 nejaušiem jautājumiem par Latviju, un 
 2. Atvērt failu `66.py` un to palaist.
 3. Ievadīt vārdu un atbildēt uz jautājumiem, ievadot atbildes numuru (1, 2 vai 3).
 
-Jāpalaiž tieši `66.py`, jo tas pats importē pārējos moduļus.
-
 ## Failu struktura
 
 | Fails | Ko dara |
