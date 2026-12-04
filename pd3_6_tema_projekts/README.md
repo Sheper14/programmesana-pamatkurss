@@ -1,8 +1,6 @@
 # Quiz spēle ar Highscore
 
-Programmēšanas pamatkursa 6. tēmas noslēguma projekts. Spēlētājs ievada vārdu, atbild uz 5 nejaušiem jautājumiem par Latviju, un rezultāts tiek saglabāts CSV failā. Beigās tiek parādīts TOP 5.
-
-Autors: **Markuss Rozentāls**
+Spēlētājs ievada vārdu, atbild uz 5 nejaušiem jautājumiem par Latviju, un rezultāts tiek saglabāts CSV failā. Beigās tiek parādīts TOP 5.
 
 ## Kā palaist
 
@@ -52,6 +50,3 @@ Jānis,5
 
 Jauni rezultāti tiek pievienoti faila beigās, vecie netiek dzēsti.
 
-## Licence
-
-MIT
